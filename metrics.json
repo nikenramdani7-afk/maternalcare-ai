@@ -1,0 +1,65 @@
+{
+  "raw_rows": 1014,
+  "valid_rows": 1014,
+  "conflicting_rows_removed": 215,
+  "duplicate_rows_removed": 418,
+  "clean_rows": 381,
+  "train_rows": 304,
+  "test_rows": 77,
+  "accuracy": 0.7662337662337663,
+  "report": {
+    "low risk": {
+      "precision": 0.7608695652173914,
+      "recall": 0.8536585365853658,
+      "f1-score": 0.8045977011494253,
+      "support": 41.0
+    },
+    "mid risk": {
+      "precision": 0.5,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.4,
+      "support": 15.0
+    },
+    "high risk": {
+      "precision": 0.9047619047619048,
+      "recall": 0.9047619047619048,
+      "f1-score": 0.9047619047619048,
+      "support": 21.0
+    },
+    "accuracy": 0.7662337662337663,
+    "macro avg": {
+      "precision": 0.7218771566597654,
+      "recall": 0.697251258226868,
+      "f1-score": 0.70311986863711,
+      "support": 77.0
+    },
+    "weighted avg": {
+      "precision": 0.7492941840767928,
+      "recall": 0.7662337662337663,
+      "f1-score": 0.7530974772354083,
+      "support": 77.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      35,
+      4,
+      2
+    ],
+    [
+      10,
+      5,
+      0
+    ],
+    [
+      1,
+      1,
+      19
+    ]
+  ],
+  "labels": [
+    "low risk",
+    "mid risk",
+    "high risk"
+  ]
+}

@@ -1,0 +1,5 @@
+1. Buka colab.research.google.com, upload MaternalCare_Colab.ipynb, jalankan semua sel. Dataset diunduh dari UCI secara otomatis. Jika gagal, unduh ZIP UCI secara manual, ekstrak CSV, ubah nama menjadi dataset_asli.csv, upload ke Colab, lalu jalankan sel pelatihan.
+2. Ekstrak hasil_pelatihan.zip. Masukkan dataset_bersih.csv, model.joblib, metrics.json bersama app.py dan requirements.txt ke repositori GitHub. Simpan dataset_asli.csv dan notebook untuk pengumpulan.
+3. Buka share.streamlit.io, hubungkan GitHub, pilih repositori dan app.py, lalu Deploy. Model hanya boleh dimuat dari hasil pelatihan sendiri.
+4. Coba menu dan catat hasil evaluasi yang sebenarnya untuk laporan. Jangan mengarang akurasi.
+Sumber: Ahmed, M. (2020). Maternal Health Risk [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5DP5D (CC BY 4.0).
