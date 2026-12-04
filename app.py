@@ -73,7 +73,6 @@ try:
 except (FileNotFoundError,ValueError) as e:
     st.error('File dataset_bersih.csv atau metrics.json belum tersedia atau tidak valid. Periksa repository GitHub.')
     st.stop()
-st.warning('Prototipe akademik, bukan alat diagnosis atau pengganti tenaga kesehatan. Gunakan data contoh, bukan data pasien yang dapat dikenali.')
 
 if page=='🏠 Beranda':
     hero('🌷  Kesehatan ibu · Kecerdasan buatan','MaternalCare AI','Eksplorasi pola risiko kesehatan ibu melalui enam indikator kesehatan dan algoritma Random Forest. Dikembangkan untuk pembelajaran dan demonstrasi akademik.')
@@ -161,3 +160,4 @@ else:
     st.info(f"Recall risiko sedang: {m['report']['mid risk']['recall']:.2%}. Model masih memiliki keterbatasan dalam mengenali kategori tersebut.")
 st.divider()
 st.caption('MaternalCare AI · Kelompok 4 · Prototipe akademik | Dataset: Ahmed (2020), UCI Machine Learning Repository, CC BY 4.0.')
+st.caption('Aplikasi edukasi, bukan alat diagnosis medis atau pengganti tenaga kesehatan. Gunakan data contoh tanpa identitas pasien.')
